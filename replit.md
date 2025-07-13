@@ -34,11 +34,12 @@ The application follows a monorepo pattern with clear separation:
 - **Manual Override**: Users can manually control conversation pace or use auto-listen mode
 
 ### Conversational AI Agent
-- **Agent Persona**: Configured as Nayeem Rahman with product leadership focus
+- **Agent Persona**: Configured as Nayeem Rahman with complete professional background and resume integration
 - **Context Management**: Maintains conversation history for coherent interactions  
-- **Project Integration**: Deep product-focused explanations of Reston (Voice AI Therapy) and Regal (Voice AI Customer Support)
-- **Response Generation**: Uses OpenAI GPT-4 for intelligent, product-minded responses emphasizing user problems, market gaps, solutions, and impact
-- **Product Leadership Focus**: Demonstrates product management thinking rather than strategic vision discussions
+- **Professional Experience**: Integrated 5+ years of product management experience at Capital One, Remesh, and Mercor Intelligence
+- **Project Integration**: Deep product-focused explanations of Reston (Voice AI Therapy) and AI Support Agent with measurable outcomes
+- **Response Generation**: Uses OpenAI GPT-4 and Realtime API for intelligent responses emphasizing quantifiable results and product impact
+- **Product Leadership Focus**: Demonstrates product management thinking with specific metrics and achievements from resume
 
 ### Frontend Architecture
 - **Component-Based**: Modular React components with TypeScript
