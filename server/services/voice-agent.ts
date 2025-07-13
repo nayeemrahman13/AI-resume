@@ -25,8 +25,8 @@ export class VoiceAgent {
       );
 
       // Generate speech audio
-      const audioBuffer = await openaiClient.generateSpeech(responseText);
-      const audioUrl = `data:audio/mp3;base64,${audioBuffer.toString('base64')}`;
+      const speechBuffer = await openaiClient.generateSpeech(responseText);
+      const audioUrl = `data:audio/mp3;base64,${speechBuffer.toString('base64')}`;
 
       // Add assistant message to history
       const assistantEntry: ConversationMessage = {
