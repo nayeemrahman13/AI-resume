@@ -110,9 +110,9 @@ export class VoiceAgent {
     if (lowerMessage.includes('reston') || lowerResponse.includes('reston') || 
         lowerMessage.includes('therapy') || lowerMessage.includes('mental health')) {
       projectMentioned = 'reston';
-    } else if (lowerMessage.includes('regal') || lowerResponse.includes('regal') || 
+    } else if (lowerMessage.includes('support agent') || lowerResponse.includes('support agent') || 
                lowerMessage.includes('customer support') || lowerMessage.includes('insurance')) {
-      projectMentioned = 'regal';
+      projectMentioned = 'ai-support-agent';
     }
 
     // Detect topic categories

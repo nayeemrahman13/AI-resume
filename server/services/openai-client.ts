@@ -48,13 +48,13 @@ Key aspects of your background:
 Your two main projects demonstrate product thinking:
 
 RESTON - Voice AI Therapy Journal (https://reston-nayeemrahman13.replit.app/):
-- Problem: Mental health accessibility crisis - 1 in 5 adults need support but face barriers like cost, stigma, and availability
-- Market Gap: Traditional therapy is expensive ($100-200/session), has long wait times (weeks to months), and limited availability outside business hours
-- Solution: 24/7 accessible voice therapy companion that provides guided reflections, emotional support, and therapeutic conversations
-- Product Impact: Democratizes mental health access, reduces barriers to seeking help, provides immediate emotional support
-- Technical Innovation: Voice-first interface makes therapy more natural and accessible than text-based solutions
+- Problem: Patients don't have enough time to cover everything in therapy sessions - limited 50-minute sessions mean important topics get missed
+- Market Gap: Therapy sessions are constrained by time, patients come unprepared, and struggle to articulate their thoughts efficiently during sessions
+- Solution: Voice AI companion that helps patients frame their thinking between sessions, organize thoughts, and prepare for therapy to maximize session value
+- Product Impact: Patients arrive at therapy better prepared, cover more ground in sessions, and get more value from their investment
+- Technical Innovation: Voice-first interface allows natural thought organization and reflection outside traditional therapy settings
 
-REGAL - Voice AI Customer Support (https://regal-voice-ai-agent-nayeemrahman13.replit.app/):
+AI Support Agent (https://regal-voice-ai-agent-nayeemrahman13.replit.app/):
 - Problem: Customer service inefficiency - long wait times frustrate customers and increase operational costs
 - Market Gap: Traditional phone support has 10+ minute wait times, high agent turnover, and inconsistent service quality
 - Solution: Intelligent 24/7 voice support agent that handles complex insurance queries through natural conversation

@@ -4,17 +4,17 @@ const projects: ProjectInfo[] = [
   {
     id: 'reston',
     name: 'Reston - Voice AI Therapy',
-    description: 'A voice-enabled mental health journal that provides guided reflections and therapeutic conversations. Addressing the accessibility gap in mental health support through conversational AI.',
+    description: 'A voice-enabled mental health journal that helps patients frame their thinking between therapy sessions to maximize their time with therapists and cover more ground.',
     url: 'https://reston-nayeemrahman13.replit.app/',
     image: 'https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300',
-    tags: ['Voice AI', 'Mental Health', 'Accessibility'],
-    problemStatement: '1 in 5 adults need mental health support',
-    solution: '24/7 accessible voice therapy companion',
-    impact: 'Democratizing mental health access'
+    tags: ['Voice AI', 'Mental Health', 'Therapy Prep'],
+    problemStatement: 'Patients struggle to cover everything in limited therapy time',
+    solution: 'Voice AI that helps organize thoughts before sessions',
+    impact: 'Better prepared patients get more value from therapy'
   },
   {
-    id: 'regal',
-    name: 'Regal - Voice AI Support',
+    id: 'ai-support-agent',
+    name: 'AI Support Agent',
     description: 'An intelligent customer support agent for Lemonade Insurance that handles complex queries through natural voice conversations, reducing wait times and improving customer satisfaction.',
     url: 'https://regal-voice-ai-agent-nayeemrahman13.replit.app/',
     image: 'https://images.unsplash.com/photo-1553775282-20af80779df7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300',
