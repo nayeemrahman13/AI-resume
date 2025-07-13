@@ -67,13 +67,30 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Get realtime session token
   app.post("/api/realtime/token", async (req, res) => {
     try {
-      // Return the API key directly for client-side use with Realtime API
-      // In production, you'd want proper authentication and token management
       if (!process.env.OPENAI_API_KEY) {
         throw new Error("OpenAI API key not configured");
       }
-      
-      res.json({ token: process.env.OPENAI_API_KEY });
+
+      const response = await fetch("https://api.openai.com/v1/realtime/sessions", {
+        method: "POST",
+        headers: {
+          "Authorization": `Bearer ${process.env.OPENAI_API_KEY}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          model: "gpt-4o-realtime-preview-2024-10-01",
+          voice: "alloy",
+        }),
+      });
+
+      if (!response.ok) {
+        const errorText = await response.text();
+        console.error("OpenAI session creation failed:", response.status, errorText);
+        throw new Error(`Failed to create session: ${response.status} ${errorText}`);
+      }
+
+      const data = await response.json();
+      res.json({ token: data.client_secret.value });
     } catch (error) {
       console.error("Token generation error:", error);
       res.status(500).json({ error: "Failed to generate session token" });
