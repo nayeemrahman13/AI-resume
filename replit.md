@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a voice-enabled AI agent application built as an interactive portfolio for the Replit AI Chief of Staff role. The application serves as a conversational showcase, allowing users to interact with an AI agent that represents Nayeem Rahman's qualifications, experience, and product leadership approach to AI development. The agent focuses on demonstrating product management thinking through two main voice AI projects.
+This is a voice-enabled AI agent application built as an interactive portfolio for the Replit AI Chief of Staff role. The application serves as a conversational showcase, allowing users to interact with an AI agent that represents Nayeem Rahman's qualifications, experience, and product leadership approach to AI development. The agent focuses on demonstrating product management thinking through two main voice AI projects and features continuous conversation flow for natural interaction.
 
 ## User Preferences
 
@@ -30,6 +30,8 @@ The application follows a monorepo pattern with clear separation:
 - **Speech Processing**: OpenAI Whisper for transcription and TTS for speech generation
 - **Real-time Interaction**: WebRTC-based voice recording with visual feedback
 - **Audio Playback**: Custom audio player for AI-generated responses
+- **Continuous Conversation**: Automatic listening restart after each response for natural conversation flow
+- **Manual Override**: Users can manually control conversation pace or use auto-listen mode
 
 ### Conversational AI Agent
 - **Agent Persona**: Configured as Nayeem Rahman with product leadership focus

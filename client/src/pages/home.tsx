@@ -1,5 +1,6 @@
 import { ProfileHero } from '@/components/profile-hero';
 import { VoiceInterface } from '@/components/voice-interface';
+import { ContinuousVoiceInterface } from '@/components/continuous-voice-interface';
 import { ProjectShowcase } from '@/components/project-showcase';
 import { ConversationTranscript } from '@/components/conversation-transcript';
 import { TechnicalSpecs } from '@/components/technical-specs';
@@ -36,7 +37,7 @@ export default function Home() {
       {/* Main Content */}
       <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <ProfileHero />
-        <VoiceInterface />
+        <ContinuousVoiceInterface />
         <ProjectShowcase />
         <ConversationTranscript />
         <TechnicalSpecs />
