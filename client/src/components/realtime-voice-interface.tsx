@@ -3,6 +3,11 @@ import { useRealtimeAgent } from '@/hooks/use-realtime-agent';
 export function RealtimeVoiceInterface() {
   const { voiceState, history, connect, disconnect } = useRealtimeAgent();
 
+  // Filter to show only message items with actual content
+  const conversationMessages = history
+    .filter(item => item.type === 'message' && item.content)
+    .slice(-10); // Show last 10 messages
+
   const getVoiceButtonContent = () => {
     if (!voiceState.connected) {
       return <i className="fas fa-microphone text-white text-3xl"></i>;
@@ -134,36 +139,46 @@ export function RealtimeVoiceInterface() {
           </div>
         )}
         
-        {/* Conversation History */}
-        {history.length > 0 && (
+        {/* Live Conversation History */}
+        {conversationMessages.length > 0 && (
           <div className="mt-8 p-4 bg-gray-50 rounded-lg max-h-64 overflow-y-auto">
             <h4 className="font-semibold text-gray-900 mb-3">Live Conversation</h4>
             <div className="space-y-2 text-left">
-              {history
-                .filter(item => item.type === 'message')
-                .map((item, index) => (
-                  <div key={item.itemId || index} className="flex items-start space-x-2">
-                    <div className={`flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center ${
-                      item.role === 'user' 
-                        ? 'bg-blue-100' 
-                        : 'bg-replit-orange'
-                    }`}>
-                      <i className={`text-xs ${
-                        item.role === 'user'
-                          ? 'fas fa-user text-blue-600'
-                          : 'fas fa-robot text-white'
-                      }`}></i>
-                    </div>
-                    <div className="flex-1">
-                      <p className="text-sm text-gray-800">
-                        <span className="font-medium">{item.role === 'user' ? 'You' : 'Nayeem'}:</span> {formatHistoryMessage(item.content)}
-                      </p>
-                    </div>
+              {conversationMessages.map((item, index) => (
+                <div key={item.itemId || index} className="flex items-start space-x-2">
+                  <div className={`flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center ${
+                    item.role === 'user' 
+                      ? 'bg-blue-100' 
+                      : 'bg-replit-orange'
+                  }`}>
+                    <i className={`text-xs ${
+                      item.role === 'user'
+                        ? 'fas fa-user text-blue-600'
+                        : 'fas fa-robot text-white'
+                    }`}></i>
                   </div>
-                ))}
+                  <div className="flex-1">
+                    <p className="text-sm text-gray-800">
+                      <span className="font-medium">{item.role === 'user' ? 'You' : 'Nayeem'}:</span> {formatHistoryMessage(item.content)}
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         )}
+        
+        {/* Instructions for true continuous conversation */}
+        <div className="mt-6 p-4 bg-green-50 rounded-lg">
+          <h4 className="font-semibold text-green-900 mb-2 flex items-center">
+            <i className="fas fa-magic mr-2"></i>
+            True Continuous Conversation
+          </h4>
+          <p className="text-sm text-green-700">
+            Once connected, just start talking naturally. I'll automatically detect when you start and stop speaking, 
+            respond immediately, then listen again. No button pressing needed - it's like talking to a real person!
+          </p>
+        </div>
       </div>
     </section>
   );

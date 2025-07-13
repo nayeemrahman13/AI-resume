@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback } from 'react';
+import { useState, useRef, useCallback, useEffect } from 'react';
 import { RealtimeAgent, RealtimeSession, RealtimeItem } from '@openai/agents/realtime';
 
 interface RealtimeVoiceState {
@@ -79,10 +79,10 @@ This is a voice conversation, so speak naturally and conversationally. Don't be 
         const token = await getSessionToken();
         
         sessionRef.current = new RealtimeSession(agent, {
-          model: "gpt-4o-realtime-preview-2025-06-03",
+          model: "gpt-4o-realtime-preview-2024-10-01",
         });
 
-        // Set up event listeners
+        // Set up event listeners for continuous conversation
         sessionRef.current.on("transport_event", (event) => {
           console.log("Transport event:", event);
         });
@@ -91,12 +91,20 @@ This is a voice conversation, so speak naturally and conversationally. Don't be 
           setHistory(newHistory);
         });
 
+        // Voice activity detection events
         sessionRef.current.on("input_audio_buffer_speech_started", () => {
+          console.log("Speech started");
           setVoiceState(prev => ({ ...prev, isListening: true, isSpeaking: false }));
         });
 
         sessionRef.current.on("input_audio_buffer_speech_stopped", () => {
+          console.log("Speech stopped");
           setVoiceState(prev => ({ ...prev, isListening: false }));
+        });
+
+        // Response events
+        sessionRef.current.on("response_audio_transcript_delta", (delta) => {
+          console.log("Response transcript delta:", delta);
         });
 
         sessionRef.current.on("response_audio_delta", () => {
@@ -104,6 +112,7 @@ This is a voice conversation, so speak naturally and conversationally. Don't be 
         });
 
         sessionRef.current.on("response_audio_done", () => {
+          console.log("Response audio done");
           setVoiceState(prev => ({ ...prev, isSpeaking: false }));
         });
 
@@ -112,6 +121,7 @@ This is a voice conversation, so speak naturally and conversationally. Don't be 
           setVoiceState(prev => ({ ...prev, error: error.message, connected: false }));
         });
 
+        // Connect to OpenAI Realtime API
         await sessionRef.current.connect({
           apiKey: token,
         });
