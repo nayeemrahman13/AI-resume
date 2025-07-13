@@ -15,7 +15,7 @@ export async function getSessionToken(): Promise<string> {
       "Content-Type": "application/json",
     },
     body: JSON.stringify({
-      model: "gpt-4o-realtime-preview-2025-06-03",
+      model: "gpt-4o-realtime-preview",
       voice: "nova",
     }),
   });

@@ -51,13 +51,13 @@ export default function Home() {
               Built for the Replit AI Chief of Staff role • Showcasing Nayeem Rahman's qualifications
             </p>
             <div className="flex justify-center space-x-6 mt-4">
-              <a href="https://github.com/nayeemrahman" className="text-gray-400 hover:text-gray-600 transition-colors">
+              <a href="https://github.com/nayeemrahman13" className="text-gray-400 hover:text-gray-600 transition-colors">
                 <i className="fab fa-github"></i>
               </a>
-              <a href="https://linkedin.com/in/nayeemrahman" className="text-gray-400 hover:text-gray-600 transition-colors">
+              <a href="https://linkedin.com/in/nayeemrahman13" className="text-gray-400 hover:text-gray-600 transition-colors">
                 <i className="fab fa-linkedin"></i>
               </a>
-              <a href="mailto:nayeem@example.com" className="text-gray-400 hover:text-gray-600 transition-colors">
+              <a href="mailto:nayeemr613@gmail.com" className="text-gray-400 hover:text-gray-600 transition-colors">
                 <i className="fas fa-envelope"></i>
               </a>
             </div>

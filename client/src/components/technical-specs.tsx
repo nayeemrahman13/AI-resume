@@ -35,10 +35,10 @@ export function TechnicalSpecs() {
       <div className="mt-8 p-4 bg-gray-50 rounded-lg">
         <h4 className="font-semibold text-gray-900 mb-2 flex items-center">
           <i className="fas fa-code mr-2 text-replit-orange"></i>
-          Built with OpenAI Agents SDK
+        Built with the OpenAI Agents SDK
         </h4>
         <p className="text-sm text-gray-600 mb-3">
-          Following the 02-voice workshop structure for consistent voice agent development patterns.
+          Fully built with Replit Agent
         </p>
         <div className="flex flex-wrap gap-2">
           <span className="px-2 py-1 bg-white rounded text-xs font-mono border">React</span>
